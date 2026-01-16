@@ -1,0 +1,207 @@
+{
+  "categories": [
+    {
+      "id": "a8a2",
+      "name": "UI/UX Design ",
+      "name_ar": "تصميم واجهات المستخدم",
+      "description_ar": "تصميم واجهات المستخدم هو إنشاء واجهات واضحة وجذابة وسهلة الاستخدام للمواقع والتطبيقات.",
+      "description": "UI Design is the process of creating clear, attractive, and easy-to-use interfaces for websites and apps."
+    }
+  ],
+  "users": [
+    {
+      "id": "4e71",
+      "fullName": "hossam sonbatyy",
+      "email": "armaggg3@gmail.com",
+      "password": "arma164202",
+      "role": "student"
+    }
+  ],
+  "inboxes": [
+    {
+      "id": "4f62",
+      "fullName": "hossam sonbatyy",
+      "email": "armaggg3@gmail.com",
+      "msg": "jtYlpoayZiLcayoQhERoSZ0sS7M5qJObY3nDlC48NMWj3mslrrKuyi"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lec001",
+      "title": "Introduction to HTML",
+      "title_ar": "مقدمة في HTML",
+      "videoUrl": "https://videos/html-intro.mp4",
+      "duration": 300,
+      "order": 1
+    }
+  ],
+  "chapters": [],
+  "courses": [
+    {
+      "id": "course001",
+      "title": "Full Web Development",
+      "title_ar": "تطوير الويب الكامل",
+      "description": "Learn HTML, CSS, JS and build projects.",
+      "description_ar": "تعلم HTML و CSS و JavaScript وقم ببناء مشاريع.",
+      "price": 49.99,
+      "thumbnail": "https://picsum.photos/200",
+      "instructor": {
+        "id": "usr002",
+        "email": "instructor@mail.com",
+        "fullName": "Mona Ibrahim",
+        "role": "instructor"
+      },
+      "chapters": [
+        {
+          "chapter": {
+            "id": "chap001",
+            "title": "Basics of Web",
+            "title_ar": "أساسيات الويب",
+            "duration": 300,
+            "lectures": [
+              {
+                "lecture": {
+                  "id": "lec001",
+                  "title": "Introduction to HTML",
+                  "title_ar": "مقدمة في HTML",
+                  "videoUrl": "https://videos/html-intro.mp4",
+                  "duration": 300,
+                  "order": 1
+                },
+                "order": 1
+              }
+            ]
+          },
+          "order": 1
+        }
+      ],
+      "category": {
+        "id": "cat001",
+        "name": "Web Development",
+        "name_ar": "تطوير الويب"
+      },
+      "level": "beginner",
+      "duration": 300,
+      "isPublished": true,
+      "rating": 4.5,
+      "totalRatings": 120,
+      "totalEnrollments": 850
+    }
+  ],
+  "tracks": [
+    {
+      "id": "trk001",
+      "name": "Frontend Mastery",
+      "name_ar": "احتراف الواجهة الأمامية",
+      "courses": [
+        {
+          "course": {
+            "id": "course001",
+            "title": "Full Web Development",
+            "price": 49.99,
+            "thumbnail": "https://picsum.photos/200"
+          },
+          "order": 1
+        }
+      ],
+      "isPublished": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord001",
+      "orderId": "ORD-1001",
+      "user": {
+        "id": "usr001",
+        "fullName": "Ahmed Ali",
+        "email": "student@mail.com"
+      },
+      "items": [
+        {
+          "course": {
+            "id": "course001",
+            "title": "Full Web Development",
+            "price": 49.99
+          },
+          "price": 49.99
+        }
+      ],
+      "paymentMethod": "Stripe",
+      "paymentStatus": "completed",
+      "total": 49.99
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev001",
+      "course": {
+        "id": "course001",
+        "title": "Full Web Development"
+      },
+      "user": {
+        "id": "usr001",
+        "fullName": "Ahmed Ali"
+      },
+      "rating": 5,
+      "comment": "Great course!"
+    }
+  ],
+  "analytics": {
+    "totalUsers": 1450,
+    "totalPurchasedCourses": 320,
+    "totalIncome": 12500,
+    "totalCourses": 42,
+    "purchasesByMonth": [
+      {
+        "month": "Jan",
+        "purchases": 20
+      },
+      {
+        "month": "Feb",
+        "purchases": 35
+      },
+      {
+        "month": "Mar",
+        "purchases": 60
+      },
+      {
+        "month": "Apr",
+        "purchases": 40
+      }
+    ],
+    "purchasesByCategory": [
+      {
+        "category": "Programming",
+        "value": 45
+      },
+      {
+        "category": "Design",
+        "value": 25
+      },
+      {
+        "category": "AI",
+        "value": 15
+      },
+      {
+        "category": "Marketing",
+        "value": 15
+      }
+    ],
+    "recentPurchases": [
+      {
+        "id": 1,
+        "user": "Ali",
+        "course": "React",
+        "price": 50,
+        "date": "2024-01-04"
+      },
+      {
+        "id": 2,
+        "user": "Mona",
+        "course": "UI/UX",
+        "price": 70,
+        "date": "2024-01-03"
+      }
+    ]
+  }
+}
